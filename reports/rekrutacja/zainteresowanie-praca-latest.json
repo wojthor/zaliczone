@@ -1,0 +1,3959 @@
+{
+  "meta": {
+    "title": "Raport zainteresowania pracą — rekrutacja ZALICZONE",
+    "description": "Snapshot kandydatów z zakładki /admin/rekrutacja przed wyczyszczeniem listy. Nowi zgłaszający się przez formularz będą znowu pojawiać się w panelu.",
+    "exported_at": "2026-11-21T18:53:13.922Z",
+    "snapshot_date": "2026-11-21",
+    "source_table": "public.candidates",
+    "source_url": "https://www.zaliczone.edu.pl/admin/rekrutacja",
+    "candidate_count": 50,
+    "date_range": {
+      "first_application": "2026-08-25T20:02:20.384516+00:00",
+      "last_application": "2026-09-20T16:50:12.578241+00:00"
+    }
+  },
+  "funnel": {
+    "applied": 50,
+    "tests_sent": 27,
+    "any_test_result": 20,
+    "all_tests_completed": 17,
+    "reviewed_by_admin": 6,
+    "in_progress": 27,
+    "rejected": 3,
+    "hired": 0,
+    "still_new": 20
+  },
+  "rates": {
+    "response_rate_pct": 60,
+    "tests_sent_rate_pct": 54,
+    "any_result_rate_pct": 40,
+    "completion_rate_among_sent_pct": 63,
+    "rejection_rate_pct": 6,
+    "hire_rate_pct": 0
+  },
+  "demographics": {
+    "student_status_count": 46,
+    "student_status_pct": 92,
+    "with_experience_count": 24,
+    "with_experience_pct": 48,
+    "with_cv_count": 0,
+    "with_cv_pct": 0,
+    "age": {
+      "count_with_dob": 50,
+      "avg": 20.7,
+      "min": 18,
+      "max": 25,
+      "buckets": {
+        "18–22": 45,
+        "23–26": 5
+      }
+    },
+    "universities": {
+      "Politechnika Gdańska ul. Gabriela Narutowicza 11/12, 80-233 Gdańsk": 2,
+      "Politechnika Gdańska, ul. Gabriela Narutowicza 11/12, 80-233 Gdańsk": 2,
+      "Uniwersytet Gdański": 2,
+      "Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie, al. Adama Mickiewicza 30, 30-059 Kraków": 1,
+      "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej w Warszawie": 1,
+      "Akademia Sztuk Pięknych we Wrocławiu ul. Generała Romualda Traugutta 19/21": 1,
+      "Akademia Wychowania Fizycznego i Sportu im. Jędrzeja Śniadeckiego w Gdańsku, Kazimierza Górskiego 1": 1,
+      "Gdański Uniwersytet Medyczny , Marii Skłodowskiej Curie 3a, 80-210 Gdańsk": 1,
+      "Gdański Uniwersytet Medyczny ul Marii Skłodowskiej Curie 3a": 1,
+      "Gdański Uniwersytet Medyczny ul. Marii Skłodowskiej-Curie 3a 80-210 Gdańsk": 1,
+      "Gdański Uniwersytet Medyczny, Marii Skłodowskiej-Curie 3a, 80-210 Gdańsk": 1,
+      "Lotnicza Akademia Wojskowa ul. Dywizjonu 303 nr 35 08-521 Dęblin": 1,
+      "Od października Akademia Ateneum w Gdańsku": 1,
+      "Politechnika Częstochowska, Generała Jana Henryka Dąbrowskiego 69, 42-201 Częstochowa": 1,
+      "Politechnika Gdańska ul. Gabriela Narutowicza 11/12": 1,
+      "Politechnika Gdańska, Gabriela Narutowicza 11/12 80-222 Gdańsk": 1,
+      "Politechnika Gdańska, Gabriela Narutowicza 11/12, 80-222 Gdańsk": 1,
+      "Politechnika Śląska Gliwice Akademicka 16 44-100": 1,
+      "Politechnika Warszawska, Ludwika Narbutta 85, 02-524 Warszawa": 1,
+      "UE we Wrocławiu": 1,
+      "Uniwersytet ekonomiczny we Wrocławiu": 1,
+      "Uniwersytet Ekonomiczny we Wrocławiu, ul. Komandorska 118/120, 53-345 Wrocław": 1,
+      "Uniwersytet Gdański Ul. Prof. Marii Janion 7, 80-309 Gdańsk": 1,
+      "Uniwersytet Gdański,  ul. prof. Marii Janion 7, 80-309 Gdańsk": 1,
+      "Uniwersytet Gdański, Prof. Marii Janion 7, 80-309 Gdańsk": 1,
+      "Uniwersytet Gdański, Wydział Biologii: Wita Stwosza 59, 80-314 Gdańsk": 1,
+      "Uniwersytet gdański, wydział matematyki, fizyki i informatyki, ul Wita Stwosza 57, Gdańsk": 1,
+      "Uniwersytet Gdański, Wydział Oceanografii  i Geografii, al. Marszałka Piłsudskiego 46, 81-378, Gdynia": 1,
+      "Uniwersytet Jagielloński, ul. Gołębia 24, 31-007 Kraków": 1,
+      "Uniwersytet Jagielloński, Wydział Biologii, ul. Gronostajowa 7": 1,
+      "Uniwersytet Komisji Edukacji Narodowej w Krakowie": 1,
+      "Uniwersytet Komisji Edukacji Narodowej w Krakowie  Podchorążych 2, 30-084 Kraków": 1,
+      "Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu": 1,
+      "Uniwersytet Papieski Jana Pawła II w Krakowie, ul. Bobrzyńskiego 10, 30-348 Kraków": 1,
+      "Uniwersytet przyrodniczy": 1,
+      "Uniwersytet Przyrodniczy w Poznaniu, ul. Wojska Polskiego 28": 1,
+      "Uniwersytet Przyrodniczy we Wrocławiu": 1,
+      "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie, al. Adama Mickiewicza 21, 31-120 Kraków": 1,
+      "Uniwersytet Rzeszowski, Rzeszów al. Kopisto 2b": 1,
+      "Uniwersytet Szczeciński, aleja Papieża Jana Pawła II 22a, 70-453 Szczecin": 1,
+      "Uniwersytet Śląski w Katowicach Gen. Stefana Grota-Roweckiego 5": 1,
+      "Uniwersytet Śląski w Katowicach ul. Bankowa 12 Katowice,": 1,
+      "Uniwersytet w Białymstoku": 1,
+      "Uniwersytet Warmińsko Mazurski w Olsztynie. Michała Oczapowskiego 2, Olsztyn": 1,
+      "Uniwersytet Wrocławski, Uniwersytecka 22/26, 50-145 Wrocław": 1,
+      "Uniwersytet WSB w Merito, aleja grunwaldzka 238A, 80-266 Gdańsk": 1,
+      "Wydział Filozoficzny Uniwersytetu Łódzkiego, Pomorska 173": 1
+    },
+    "hours_per_week": {
+      "3 - 10 godz./tyg": 24,
+      "10 -15 godz./tyg": 15,
+      "15 - 20 godz./tyg": 7,
+      "3 godz./tyg": 3,
+      "Przedział od 10 do 20 godz./tyg": 1
+    }
+  },
+  "by_status": {
+    "IN_PROGRESS": 27,
+    "REJECTED": 3,
+    "NEW": 20
+  },
+  "by_status_pl": {
+    "W toku": 27,
+    "Odrzucony": 3,
+    "Nowy": 20
+  },
+  "time_series": {
+    "by_day": {
+      "2026-08-25": 12,
+      "2026-08-26": 1,
+      "2026-08-27": 1,
+      "2026-08-30": 2,
+      "2026-08-31": 4,
+      "2026-09-01": 1,
+      "2026-09-02": 11,
+      "2026-09-04": 1,
+      "2026-09-05": 1,
+      "2026-09-06": 1,
+      "2026-09-07": 1,
+      "2026-09-08": 3,
+      "2026-09-10": 1,
+      "2026-09-11": 2,
+      "2026-09-12": 1,
+      "2026-09-14": 1,
+      "2026-09-15": 2,
+      "2026-09-17": 1,
+      "2026-09-19": 2,
+      "2026-09-20": 1
+    },
+    "by_week": {
+      "2026-W35": 16,
+      "2026-W36": 19,
+      "2026-W37": 8,
+      "2026-W38": 7
+    },
+    "by_month": {
+      "2026-08": 20,
+      "2026-09": 30
+    }
+  },
+  "subjects": {
+    "by_subject": {
+      "Matematyka": 30,
+      "Język angielski": 21,
+      "Biologia": 10,
+      "Język polski": 9,
+      "Chemia": 4,
+      "Historia": 4,
+      "Język niemiecki": 3,
+      "Fizyka": 1,
+      "Fotografia, Filmoznawstwo": 1,
+      "Geografia": 1,
+      "Język hiszpański": 1,
+      "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)": 1
+    },
+    "by_level": {
+      "Szkoła średnia - poziom podstawowy": 48,
+      "Szkoła podstawowa": 45,
+      "Matura": 31,
+      "Szkoła średnia - poziom rozszerzony": 28
+    },
+    "by_subject_level": {
+      "Matematyka · Szkoła podstawowa": 29,
+      "Matematyka · Szkoła średnia - poziom podstawowy": 25,
+      "Język angielski · Szkoła średnia - poziom podstawowy": 19,
+      "Język angielski · Szkoła podstawowa": 18,
+      "Język angielski · Szkoła średnia - poziom rozszerzony": 14,
+      "Matematyka · Matura": 12,
+      "Język angielski · Matura": 11,
+      "Biologia · Szkoła podstawowa": 10,
+      "Biologia · Szkoła średnia - poziom rozszerzony": 9,
+      "Biologia · Szkoła średnia - poziom podstawowy": 8,
+      "Język polski · Szkoła podstawowa": 7,
+      "Język polski · Szkoła średnia - poziom podstawowy": 7,
+      "Biologia · Matura": 6,
+      "Język polski · Matura": 5,
+      "Historia · Szkoła podstawowa": 4,
+      "Historia · Szkoła średnia - poziom podstawowy": 4,
+      "Matematyka · Szkoła średnia - poziom rozszerzony": 4,
+      "Chemia · Szkoła podstawowa": 3,
+      "Chemia · Szkoła średnia - poziom podstawowy": 3,
+      "Język niemiecki · Szkoła podstawowa": 3,
+      "Język niemiecki · Szkoła średnia - poziom podstawowy": 3,
+      "Język polski · Szkoła średnia - poziom rozszerzony": 3,
+      "Chemia · Szkoła średnia - poziom rozszerzony": 2,
+      "Historia · Matura": 2,
+      "Historia · Szkoła średnia - poziom rozszerzony": 2,
+      "Język niemiecki · Matura": 2,
+      "Język niemiecki · Szkoła średnia - poziom rozszerzony": 2,
+      "Chemia · Matura": 1,
+      "Fizyka · Szkoła podstawowa": 1,
+      "Fizyka · Szkoła średnia - poziom rozszerzony": 1,
+      "Fotografia, Filmoznawstwo · Matura": 1,
+      "Fotografia, Filmoznawstwo · Szkoła podstawowa": 1,
+      "Fotografia, Filmoznawstwo · Szkoła średnia - poziom podstawowy": 1,
+      "Fotografia, Filmoznawstwo · Szkoła średnia - poziom rozszerzony": 1,
+      "Geografia · Szkoła podstawowa": 1,
+      "Język hiszpański · Matura": 1,
+      "Język hiszpański · Szkoła podstawowa": 1,
+      "Język hiszpański · Szkoła średnia - poziom podstawowy": 1,
+      "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Matura": 1,
+      "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Szkoła podstawowa": 1,
+      "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Szkoła średnia - poziom podstawowy": 1,
+      "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Szkoła średnia - poziom rozszerzony": 1
+    },
+    "score_stats_by_subject": {
+      "Chemia": {
+        "count": 1,
+        "avgPct": 80,
+        "minPct": 80,
+        "maxPct": 80
+      },
+      "Biologia": {
+        "count": 5,
+        "avgPct": 93.3,
+        "minPct": 73.3,
+        "maxPct": 100
+      },
+      "Matematyka": {
+        "count": 12,
+        "avgPct": 94.4,
+        "minPct": 80,
+        "maxPct": 100
+      },
+      "Język niemiecki": {
+        "count": 2,
+        "avgPct": 93.4,
+        "minPct": 86.7,
+        "maxPct": 100
+      },
+      "Język polski": {
+        "count": 4,
+        "avgPct": 100,
+        "minPct": 100,
+        "maxPct": 100
+      },
+      "Język angielski": {
+        "count": 9,
+        "avgPct": 88.1,
+        "minPct": 73.3,
+        "maxPct": 100
+      },
+      "Historia": {
+        "count": 1,
+        "avgPct": 93.3,
+        "minPct": 93.3,
+        "maxPct": 93.3
+      },
+      "Język hiszpański": {
+        "count": 1,
+        "avgPct": 93.3,
+        "minPct": 93.3,
+        "maxPct": 93.3
+      },
+      "Język Angielski": {
+        "count": 1,
+        "avgPct": 93.3,
+        "minPct": 93.3,
+        "maxPct": 93.3
+      }
+    }
+  },
+  "engagement": {
+    "responded": 30,
+    "never_contacted_still_new": 20,
+    "tests_sent": 27,
+    "tests_reviewed_manually": 6,
+    "with_any_test_result": 20,
+    "completed_all_expected_tests": 17
+  },
+  "chart_ready": {
+    "status_pie": [
+      {
+        "label": "W toku",
+        "value": 27,
+        "key": "IN_PROGRESS"
+      },
+      {
+        "label": "Odrzucony",
+        "value": 3,
+        "key": "REJECTED"
+      },
+      {
+        "label": "Nowy",
+        "value": 20,
+        "key": "NEW"
+      }
+    ],
+    "applications_by_month": [
+      {
+        "label": "2026-08",
+        "value": 20
+      },
+      {
+        "label": "2026-09",
+        "value": 30
+      }
+    ],
+    "applications_by_week": [
+      {
+        "label": "2026-W35",
+        "value": 16
+      },
+      {
+        "label": "2026-W36",
+        "value": 19
+      },
+      {
+        "label": "2026-W37",
+        "value": 8
+      },
+      {
+        "label": "2026-W38",
+        "value": 7
+      }
+    ],
+    "applications_by_day": [
+      {
+        "label": "2026-08-25",
+        "value": 12
+      },
+      {
+        "label": "2026-08-26",
+        "value": 1
+      },
+      {
+        "label": "2026-08-27",
+        "value": 1
+      },
+      {
+        "label": "2026-08-30",
+        "value": 2
+      },
+      {
+        "label": "2026-08-31",
+        "value": 4
+      },
+      {
+        "label": "2026-09-01",
+        "value": 1
+      },
+      {
+        "label": "2026-09-02",
+        "value": 11
+      },
+      {
+        "label": "2026-09-04",
+        "value": 1
+      },
+      {
+        "label": "2026-09-05",
+        "value": 1
+      },
+      {
+        "label": "2026-09-06",
+        "value": 1
+      },
+      {
+        "label": "2026-09-07",
+        "value": 1
+      },
+      {
+        "label": "2026-09-08",
+        "value": 3
+      },
+      {
+        "label": "2026-09-10",
+        "value": 1
+      },
+      {
+        "label": "2026-09-11",
+        "value": 2
+      },
+      {
+        "label": "2026-09-12",
+        "value": 1
+      },
+      {
+        "label": "2026-09-14",
+        "value": 1
+      },
+      {
+        "label": "2026-09-15",
+        "value": 2
+      },
+      {
+        "label": "2026-09-17",
+        "value": 1
+      },
+      {
+        "label": "2026-09-19",
+        "value": 2
+      },
+      {
+        "label": "2026-09-20",
+        "value": 1
+      }
+    ],
+    "subjects_bar": [
+      {
+        "label": "Matematyka",
+        "value": 30
+      },
+      {
+        "label": "Język angielski",
+        "value": 21
+      },
+      {
+        "label": "Biologia",
+        "value": 10
+      },
+      {
+        "label": "Język polski",
+        "value": 9
+      },
+      {
+        "label": "Chemia",
+        "value": 4
+      },
+      {
+        "label": "Historia",
+        "value": 4
+      },
+      {
+        "label": "Język niemiecki",
+        "value": 3
+      },
+      {
+        "label": "Fizyka",
+        "value": 1
+      },
+      {
+        "label": "Fotografia, Filmoznawstwo",
+        "value": 1
+      },
+      {
+        "label": "Geografia",
+        "value": 1
+      },
+      {
+        "label": "Język hiszpański",
+        "value": 1
+      },
+      {
+        "label": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)",
+        "value": 1
+      }
+    ],
+    "levels_bar": [
+      {
+        "label": "Szkoła średnia - poziom podstawowy",
+        "value": 48
+      },
+      {
+        "label": "Szkoła podstawowa",
+        "value": 45
+      },
+      {
+        "label": "Matura",
+        "value": 31
+      },
+      {
+        "label": "Szkoła średnia - poziom rozszerzony",
+        "value": 28
+      }
+    ],
+    "subject_level_bar": [
+      {
+        "label": "Matematyka · Szkoła podstawowa",
+        "value": 29
+      },
+      {
+        "label": "Matematyka · Szkoła średnia - poziom podstawowy",
+        "value": 25
+      },
+      {
+        "label": "Język angielski · Szkoła średnia - poziom podstawowy",
+        "value": 19
+      },
+      {
+        "label": "Język angielski · Szkoła podstawowa",
+        "value": 18
+      },
+      {
+        "label": "Język angielski · Szkoła średnia - poziom rozszerzony",
+        "value": 14
+      },
+      {
+        "label": "Matematyka · Matura",
+        "value": 12
+      },
+      {
+        "label": "Język angielski · Matura",
+        "value": 11
+      },
+      {
+        "label": "Biologia · Szkoła podstawowa",
+        "value": 10
+      },
+      {
+        "label": "Biologia · Szkoła średnia - poziom rozszerzony",
+        "value": 9
+      },
+      {
+        "label": "Biologia · Szkoła średnia - poziom podstawowy",
+        "value": 8
+      },
+      {
+        "label": "Język polski · Szkoła podstawowa",
+        "value": 7
+      },
+      {
+        "label": "Język polski · Szkoła średnia - poziom podstawowy",
+        "value": 7
+      },
+      {
+        "label": "Biologia · Matura",
+        "value": 6
+      },
+      {
+        "label": "Język polski · Matura",
+        "value": 5
+      },
+      {
+        "label": "Historia · Szkoła podstawowa",
+        "value": 4
+      },
+      {
+        "label": "Historia · Szkoła średnia - poziom podstawowy",
+        "value": 4
+      },
+      {
+        "label": "Matematyka · Szkoła średnia - poziom rozszerzony",
+        "value": 4
+      },
+      {
+        "label": "Chemia · Szkoła podstawowa",
+        "value": 3
+      },
+      {
+        "label": "Chemia · Szkoła średnia - poziom podstawowy",
+        "value": 3
+      },
+      {
+        "label": "Język niemiecki · Szkoła podstawowa",
+        "value": 3
+      },
+      {
+        "label": "Język niemiecki · Szkoła średnia - poziom podstawowy",
+        "value": 3
+      },
+      {
+        "label": "Język polski · Szkoła średnia - poziom rozszerzony",
+        "value": 3
+      },
+      {
+        "label": "Chemia · Szkoła średnia - poziom rozszerzony",
+        "value": 2
+      },
+      {
+        "label": "Historia · Matura",
+        "value": 2
+      },
+      {
+        "label": "Historia · Szkoła średnia - poziom rozszerzony",
+        "value": 2
+      },
+      {
+        "label": "Język niemiecki · Matura",
+        "value": 2
+      },
+      {
+        "label": "Język niemiecki · Szkoła średnia - poziom rozszerzony",
+        "value": 2
+      },
+      {
+        "label": "Chemia · Matura",
+        "value": 1
+      },
+      {
+        "label": "Fizyka · Szkoła podstawowa",
+        "value": 1
+      },
+      {
+        "label": "Fizyka · Szkoła średnia - poziom rozszerzony",
+        "value": 1
+      },
+      {
+        "label": "Fotografia, Filmoznawstwo · Matura",
+        "value": 1
+      },
+      {
+        "label": "Fotografia, Filmoznawstwo · Szkoła podstawowa",
+        "value": 1
+      },
+      {
+        "label": "Fotografia, Filmoznawstwo · Szkoła średnia - poziom podstawowy",
+        "value": 1
+      },
+      {
+        "label": "Fotografia, Filmoznawstwo · Szkoła średnia - poziom rozszerzony",
+        "value": 1
+      },
+      {
+        "label": "Geografia · Szkoła podstawowa",
+        "value": 1
+      },
+      {
+        "label": "Język hiszpański · Matura",
+        "value": 1
+      },
+      {
+        "label": "Język hiszpański · Szkoła podstawowa",
+        "value": 1
+      },
+      {
+        "label": "Język hiszpański · Szkoła średnia - poziom podstawowy",
+        "value": 1
+      },
+      {
+        "label": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Matura",
+        "value": 1
+      },
+      {
+        "label": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Szkoła podstawowa",
+        "value": 1
+      },
+      {
+        "label": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Szkoła średnia - poziom podstawowy",
+        "value": 1
+      },
+      {
+        "label": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa) · Szkoła średnia - poziom rozszerzony",
+        "value": 1
+      }
+    ],
+    "hours_bar": [
+      {
+        "label": "3 - 10 godz./tyg",
+        "value": 24
+      },
+      {
+        "label": "10 -15 godz./tyg",
+        "value": 15
+      },
+      {
+        "label": "15 - 20 godz./tyg",
+        "value": 7
+      },
+      {
+        "label": "3 godz./tyg",
+        "value": 3
+      },
+      {
+        "label": "Przedział od 10 do 20 godz./tyg",
+        "value": 1
+      }
+    ],
+    "age_buckets_bar": [
+      {
+        "label": "18–22",
+        "value": 45
+      },
+      {
+        "label": "23–26",
+        "value": 5
+      }
+    ],
+    "funnel_steps": [
+      {
+        "label": "Zgłoszenia",
+        "value": 50
+      },
+      {
+        "label": "Wysłano testy",
+        "value": 27
+      },
+      {
+        "label": "Jest wynik testu",
+        "value": 20
+      },
+      {
+        "label": "Ukończone wszystkie testy",
+        "value": 17
+      },
+      {
+        "label": "Sprawdzone przez admina",
+        "value": 6
+      },
+      {
+        "label": "Odrzuceni",
+        "value": 3
+      },
+      {
+        "label": "Zatrudnieni",
+        "value": 0
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "f6a693b1-4619-4585-a258-96a914ae811f",
+      "full_name": "Julia Miedzińska",
+      "email": "jmiedzinska859@gmail.com",
+      "phone": "693369107",
+      "dob": "2006-04-14",
+      "age": 20,
+      "student_status": true,
+      "university": "Gdański Uniwersytet Medyczny ul. Marii Skłodowskiej-Curie 3a 80-210 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa; Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony; Chemia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Chemia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Chemia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Chemia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Biologia",
+        "Chemia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 3,
+      "test_results": [
+        {
+          "subject": "Chemia",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "12/15",
+          "parsed": {
+            "got": 12,
+            "max": 15,
+            "pct": 80
+          }
+        },
+        {
+          "subject": "Biologia",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        },
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła podstawowa",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-23",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:02:20.384516+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "ff8b54c1-b39a-4cba-8921-f43dcd1f7d27",
+      "full_name": "Aleksandra Feliksiak",
+      "email": "olafeliksiak501@gmail.com",
+      "phone": "534665649",
+      "dob": "2006-02-21",
+      "age": 20,
+      "student_status": true,
+      "university": "Uniwersytet ekonomiczny we Wrocławiu",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Niemiecki: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język niemiecki"
+        }
+      ],
+      "subjects": [
+        "Język niemiecki"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Język niemiecki",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-24",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:39:09.130005+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "a4245537-172a-4a62-bc0b-2cb2819aaf08",
+      "full_name": "Tomasz Ogórek",
+      "email": "ogorekt5@gmail.com",
+      "phone": "724318864",
+      "dob": "2006-05-30",
+      "age": 20,
+      "student_status": true,
+      "university": "Uniwersytet przyrodniczy",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "12/15",
+          "parsed": {
+            "got": 12,
+            "max": 15,
+            "pct": 80
+          }
+        },
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła podstawowa",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-23",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:39:26.834269+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "73a6bf89-3941-433b-ae43-22ffbe69925c",
+      "full_name": "Julia Sikorska",
+      "email": "julsesc29@gmail.com",
+      "phone": "733 740 331",
+      "dob": "2003-07-23",
+      "age": 23,
+      "student_status": true,
+      "university": "Uniwersytet Wrocławski, Uniwersytecka 22/26, 50-145 Wrocław",
+      "experience": true,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język polski"
+        }
+      ],
+      "subjects": [
+        "Język polski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Język polski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-24",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:39:56.71904+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "46188cac-0eb6-40ae-b1a9-a5b1c4b6e9bf",
+      "full_name": "Anna Lorenc",
+      "email": "anialor110@gmail.com",
+      "phone": "784240303",
+      "dob": "2007-07-16",
+      "age": 19,
+      "student_status": true,
+      "university": "Uniwersytet Gdański",
+      "experience": false,
+      "hours_per_week": "Przedział od 10 do 20 godz./tyg",
+      "levels_raw": "Polski: Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Angielski: Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 2,
+      "test_results": [
+        {
+          "subject": "Język polski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        },
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-27",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:40:06.077241+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "a7af4974-ff18-4c84-bc2e-4acf5bd2491b",
+      "full_name": "Michalina Wysok",
+      "email": "michalinawysok@gmail.com",
+      "phone": "785599651",
+      "dob": "2006-09-24",
+      "age": 20,
+      "student_status": true,
+      "university": "Uniwersytet gdański, wydział matematyki, fizyki i informatyki, ul Wita Stwosza 57, Gdańsk",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-27",
+      "tests_reviewed_manually": true,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:40:15.429348+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "8b1cefb0-31d7-4f10-8d8c-ab13628d9ddb",
+      "full_name": "Bartłomiej Olbrych",
+      "email": "olbrychbartlomiej@gmail.com",
+      "phone": "570 637 491",
+      "dob": "2005-02-24",
+      "age": 21,
+      "student_status": true,
+      "university": "Politechnika Częstochowska, Generała Jana Henryka Dąbrowskiego 69, 42-201 Częstochowa",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Historia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Historia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Historia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski",
+        "Historia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 3,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "13/15",
+          "parsed": {
+            "got": 13,
+            "max": 15,
+            "pct": 86.7
+          }
+        },
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "11/15",
+          "parsed": {
+            "got": 11,
+            "max": 15,
+            "pct": 73.3
+          }
+        },
+        {
+          "subject": "Historia",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        },
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "12/15",
+          "parsed": {
+            "got": 12,
+            "max": 15,
+            "pct": 80
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-29",
+      "tests_reviewed_manually": true,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:40:24.026186+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "25321556-4e56-40b2-b4b9-eda150a8704a",
+      "full_name": "Bernadetta Kowalczyk",
+      "email": "bernattka@gmail.com",
+      "phone": "881088699",
+      "dob": "2004-01-22",
+      "age": 22,
+      "student_status": true,
+      "university": "Lotnicza Akademia Wojskowa ul. Dywizjonu 303 nr 35 08-521 Dęblin",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-27",
+      "tests_reviewed_manually": true,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:40:33.328527+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "0ebe6037-fe81-4195-ad02-8c84f0ee9985",
+      "full_name": "Natalia Żurek",
+      "email": "zureknatalia2005@gmail.com",
+      "phone": "730313101",
+      "dob": "2005-11-24",
+      "age": 20,
+      "student_status": true,
+      "university": "Uniwersytet Śląski w Katowicach Gen. Stefana Grota-Roweckiego 5",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa; Biologia: Szkoła podstawowa; Geografia: Szkoła podstawowa",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Geografia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Biologia",
+        "Geografia"
+      ],
+      "levels": [
+        "Szkoła podstawowa"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-29",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:40:42.027492+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "14f9ba37-19a5-4935-8de0-dc9869869ebe",
+      "full_name": "Aleksandra Mikulska",
+      "email": "aleksandramikulska21@gmail.com",
+      "phone": "723 263 531",
+      "dob": "2005-08-12",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Gdański,  ul. prof. Marii Janion 7, 80-309 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 godz./tyg",
+      "levels_raw": "Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Niemiecki: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język niemiecki"
+        }
+      ],
+      "subjects": [
+        "Język angielski",
+        "Język niemiecki"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 2,
+      "test_results": [
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "13/15",
+          "parsed": {
+            "got": 13,
+            "max": 15,
+            "pct": 86.7
+          }
+        },
+        {
+          "subject": "Język niemiecki",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "13/15",
+          "parsed": {
+            "got": 13,
+            "max": 15,
+            "pct": 86.7
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-29",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:40:51.155929+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "45881fea-6438-4c21-8407-2f72e5098794",
+      "full_name": "Kinga Majchrowska",
+      "email": "k.majchrowska.12@gmail.com",
+      "phone": "69106404",
+      "dob": "2005-12-29",
+      "age": 20,
+      "student_status": true,
+      "university": "UE we Wrocławiu",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-27",
+      "tests_reviewed_manually": true,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:41:00.025053+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "6dc44aa5-301a-4133-971c-1459edce2bbd",
+      "full_name": "Helena Kornowska",
+      "email": "hkornowska8@gmail.com",
+      "phone": "535428779",
+      "dob": "2008-01-12",
+      "age": 18,
+      "student_status": false,
+      "university": "Od października Akademia Ateneum w Gdańsku",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa; Język hiszpański: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język hiszpański"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język hiszpański"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język hiszpański"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język hiszpański"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 2,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła podstawowa",
+          "score": "12/15",
+          "parsed": {
+            "got": 12,
+            "max": 15,
+            "pct": 80
+          }
+        },
+        {
+          "subject": "Język hiszpański",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-29",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-25T20:41:08.969424+00:00",
+      "created_day": "2026-08-25",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "591d127d-3807-42f4-9167-6f39b2736d4f",
+      "full_name": "Arkadiusz Piekuś",
+      "email": "arek.piekus@gmail.com",
+      "phone": "605934482",
+      "dob": "2005-05-23",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Rzeszowski, Rzeszów al. Kopisto 2b",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Angielski: Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-08-27",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-26T09:28:05.284179+00:00",
+      "created_day": "2026-08-26",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "1a8c1cca-0db5-4db5-8651-11ed8593b639",
+      "full_name": "Patrycja Magiera",
+      "email": "patusia.magierapewel@gmail.com",
+      "phone": "882041130",
+      "dob": "2005-05-12",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Komisji Edukacji Narodowej w Krakowie",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony; Chemia: Szkoła podstawowa",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Chemia"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Matematyka",
+        "Biologia",
+        "Chemia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 4,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Język polski",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-03",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-27T17:29:46.441866+00:00",
+      "created_day": "2026-08-27",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "cd88b22b-339d-41e9-b3c9-fcb6899b79a8",
+      "full_name": "Natalia Nowak",
+      "email": "natalianowak.kontakt@gmail.com",
+      "phone": "+48 579072604",
+      "dob": "2008-05-24",
+      "age": 18,
+      "student_status": false,
+      "university": "Uniwersytet Gdański, Prof. Marii Janion 7, 80-309 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 2,
+      "test_results": [
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "13/15",
+          "parsed": {
+            "got": 13,
+            "max": 15,
+            "pct": 86.7
+          }
+        },
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-01",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-30T16:03:28.154056+00:00",
+      "created_day": "2026-08-30",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "47f3dd40-2921-49b3-8381-93724639557c",
+      "full_name": "Zuzanna Sobiech",
+      "email": "zuzanna.sobiech00@gmail.com",
+      "phone": "724087285",
+      "dob": "2007-05-21",
+      "age": 19,
+      "student_status": true,
+      "university": "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej w Warszawie",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-01",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-30T21:01:56.108249+00:00",
+      "created_day": "2026-08-30",
+      "created_week": "2026-W35",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "9851877d-ed43-415b-aa56-ef9320cdd51f",
+      "full_name": "Natalia Młynarek",
+      "email": "n.mlynarek04@gmail.com",
+      "phone": "519834035",
+      "dob": "2005-04-04",
+      "age": 21,
+      "student_status": true,
+      "university": "Politechnika Warszawska, Ludwika Narbutta 85, 02-524 Warszawa",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-01",
+      "tests_reviewed_manually": true,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-08-31T15:51:53.258473+00:00",
+      "created_day": "2026-08-31",
+      "created_week": "2026-W36",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "2d3f2b7a-94a2-466f-a145-8372a757d59e",
+      "full_name": "Zuzanna Letkiman",
+      "email": "letkiman49@gmail.com",
+      "phone": "690483114",
+      "dob": "2003-01-05",
+      "age": 23,
+      "student_status": true,
+      "university": "Uniwersytet WSB w Merito, aleja grunwaldzka 238A, 80-266 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Matematyka: Szkoła podstawowa",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "REJECTED",
+      "status_pl": "Odrzucony",
+      "created_at": "2026-08-31T20:34:24.331472+00:00",
+      "created_day": "2026-08-31",
+      "created_week": "2026-W36",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "af5d06ab-755b-4ac0-a141-35774b857cc1",
+      "full_name": "Marek Woźniak",
+      "email": "mark2356355@gmail.com",
+      "phone": "576974847",
+      "dob": "2004-02-14",
+      "age": 22,
+      "student_status": true,
+      "university": "Gdański Uniwersytet Medyczny, Marii Skłodowskiej-Curie 3a, 80-210 Gdańsk",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Chemia: Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Chemia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Chemia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Chemia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski",
+        "Chemia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "REJECTED",
+      "status_pl": "Odrzucony",
+      "created_at": "2026-08-31T20:35:12.28902+00:00",
+      "created_day": "2026-08-31",
+      "created_week": "2026-W36",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "7cf102f8-911c-4303-bb05-bce833cd7cc5",
+      "full_name": "Jakub Kosatka",
+      "email": "jakubphotokos@gmail.com",
+      "phone": "790251007",
+      "dob": "2005-03-11",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Gdański Ul. Prof. Marii Janion 7, 80-309 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 godz./tyg",
+      "levels_raw": "Fotografia, Filmoznawstwo: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Fotografia, Filmoznawstwo"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Fotografia, Filmoznawstwo"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Fotografia, Filmoznawstwo"
+        },
+        {
+          "level": "Matura",
+          "subject": "Fotografia, Filmoznawstwo"
+        }
+      ],
+      "subjects": [
+        "Fotografia, Filmoznawstwo"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "REJECTED",
+      "status_pl": "Odrzucony",
+      "created_at": "2026-08-31T20:38:24.302932+00:00",
+      "created_day": "2026-08-31",
+      "created_week": "2026-W36",
+      "created_month": "2026-08",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "e2f56eb6-b40b-4f44-b6cb-bcb91d73a193",
+      "full_name": "Weronika Kulińska",
+      "email": "czekerska@gmail.com",
+      "phone": "536273032",
+      "dob": "2001-01-20",
+      "age": 25,
+      "student_status": true,
+      "university": "Uniwersytet Gdański, Wydział Oceanografii  i Geografii, al. Marszałka Piłsudskiego 46, 81-378, Gdynia",
+      "experience": false,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Język angielski",
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 2,
+      "test_results": [
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        },
+        {
+          "subject": "Biologia",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "11/15",
+          "parsed": {
+            "got": 11,
+            "max": 15,
+            "pct": 73.3
+          }
+        },
+        {
+          "subject": "Biologia",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-01T07:33:23.731287+00:00",
+      "created_day": "2026-09-01",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "2a86a887-5f1a-4c3e-8f0d-96514f5f1e31",
+      "full_name": "Zuzanna Sosnowska",
+      "email": "zuziasosnowska535@gmail.com",
+      "phone": "535202715",
+      "dob": "2006-02-02",
+      "age": 20,
+      "student_status": true,
+      "university": "Wydział Filozoficzny Uniwersytetu Łódzkiego, Pomorska 173",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Matematyka: Szkoła podstawowa; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Historia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Historia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Historia"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Matematyka",
+        "Język angielski",
+        "Historia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 4,
+      "tests_completed": 2,
+      "test_results": [
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        },
+        {
+          "subject": "Język polski",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T11:46:21.608544+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "28abdb72-d00d-485a-8260-ebf171053050",
+      "full_name": "Nikola Kamińska",
+      "email": "nikolakaminska345@gmail.com",
+      "phone": "+48 662 099 206",
+      "dob": "2008-07-02",
+      "age": 18,
+      "student_status": true,
+      "university": "Uniwersytet Jagielloński, Wydział Biologii, ul. Gronostajowa 7",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski",
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 3,
+      "test_results": [
+        {
+          "subject": "Język angielski",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "13/15",
+          "parsed": {
+            "got": 13,
+            "max": 15,
+            "pct": 86.7
+          }
+        },
+        {
+          "subject": "Biologia",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        },
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-03",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T11:49:48.255356+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "3823a1d8-5160-48c3-85f6-e10e29830c68",
+      "full_name": "Damian Stankiewicz",
+      "email": "stankiewiczdamian09@gmail.com",
+      "phone": "507511710",
+      "dob": "2004-09-09",
+      "age": 22,
+      "student_status": true,
+      "university": "Uniwersytet w Białymstoku",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Historia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Historia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Historia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Historia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Historia"
+        }
+      ],
+      "subjects": [
+        "Historia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-03",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T12:09:22.93721+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "50533499-950a-4447-b85b-84a128efff4c",
+      "full_name": "Malwina Lis",
+      "email": "malwina.lis2020@gmail.com",
+      "phone": "884033995",
+      "dob": "2006-08-24",
+      "age": 20,
+      "student_status": true,
+      "university": "Politechnika Gdańska ul. Gabriela Narutowicza 11/12",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Angielski: Szkoła podstawowa",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T12:27:42.928225+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "11831ef3-d4b0-4a58-9eb2-4a6d99cc7db0",
+      "full_name": "Urszula Jurkiewicz",
+      "email": "ula.jurk54@icloud.com",
+      "phone": "508302690",
+      "dob": "2006-10-27",
+      "age": 20,
+      "student_status": true,
+      "university": "Uniwersytet Przyrodniczy we Wrocławiu",
+      "experience": true,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa; Angielski: Szkoła podstawowa",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Język Angielski",
+          "level": "Szkoła podstawowa",
+          "score": "14/15",
+          "parsed": {
+            "got": 14,
+            "max": 15,
+            "pct": 93.3
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T12:38:54.645174+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "7a3be894-987c-408d-a519-b65b7fcca328",
+      "full_name": "Nela Pietrzak",
+      "email": "nela.pietrzak2509@gmail.com",
+      "phone": "796050908",
+      "dob": "2007-09-25",
+      "age": 19,
+      "student_status": false,
+      "university": "Uniwersytet Warmińsko Mazurski w Olsztynie. Michała Oczapowskiego 2, Olsztyn",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Chemia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Chemia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Chemia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski",
+        "Chemia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T13:06:29.82036+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": false
+    },
+    {
+      "id": "3436fb6f-44e7-4d30-a2c6-32b89506e2fc",
+      "full_name": "Natalia Prządka",
+      "email": "nataprzadka@gmail.com",
+      "phone": "798428670",
+      "dob": "2005-01-28",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Przyrodniczy w Poznaniu, ul. Wojska Polskiego 28",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Biologia",
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T13:13:11.67503+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "bdc9de40-c90f-45fd-b42d-38758eced12e",
+      "full_name": "Hubert Słomka",
+      "email": "hubi.slomka@gmail.com",
+      "phone": "500208139",
+      "dob": "2006-09-18",
+      "age": 20,
+      "student_status": true,
+      "university": "Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie, al. Adama Mickiewicza 30, 30-059 Kraków",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 1,
+      "test_results": [
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła podstawowa",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        },
+        {
+          "subject": "Matematyka",
+          "level": "Szkoła średnia - poziom podstawowy",
+          "score": "15/15",
+          "parsed": {
+            "got": 15,
+            "max": 15,
+            "pct": 100
+          }
+        }
+      ],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-09-02",
+      "tests_reviewed_manually": true,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-02T13:14:36.451443+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": true
+    },
+    {
+      "id": "ac09510c-9524-4e2a-a1d6-eadcc53f4e06",
+      "full_name": "Bartosz Kruczek",
+      "email": "krukolowskyyy@gmail.com",
+      "phone": "507589269",
+      "dob": "2004-03-16",
+      "age": 22,
+      "student_status": true,
+      "university": "Politechnika Śląska Gliwice Akademicka 16 44-100",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-02T15:40:37.728828+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "a52b85c6-9e35-4b75-b1b9-4988bb16cc36",
+      "full_name": "Amelia Janik",
+      "email": "amijanik2005@gmail.com",
+      "phone": "535818876",
+      "dob": "2005-09-16",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Śląski w Katowicach ul. Bankowa 12 Katowice,",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Angielski: Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-02T15:48:02.508773+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "5bda75c7-f809-4c83-8ec8-a4741160b019",
+      "full_name": "Julia Lewandowska",
+      "email": "julialewandowska7905@gmail.com",
+      "phone": "530 307 154",
+      "dob": "2005-09-07",
+      "age": 21,
+      "student_status": true,
+      "university": "Politechnika Gdańska, ul. Gabriela Narutowicza 11/12, 80-233 Gdańsk",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-02T19:25:26.98164+00:00",
+      "created_day": "2026-09-02",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "39eb8296-f294-42b6-a03a-7bdeeaf90a29",
+      "full_name": "Marta Olszewska",
+      "email": "molszewska.grafika@gmail.com",
+      "phone": "601921020",
+      "dob": "2002-02-25",
+      "age": 24,
+      "student_status": true,
+      "university": "Akademia Sztuk Pięknych we Wrocławiu ul. Generała Romualda Traugutta 19/21",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-04T09:55:44.312357+00:00",
+      "created_day": "2026-09-04",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "616dbc8b-1c2a-49e1-a19d-5038be426ab3",
+      "full_name": "Hanna Kałużna",
+      "email": "kaluzna.hanna.05@gmail.com",
+      "phone": "697 572 922",
+      "dob": "2005-05-20",
+      "age": 21,
+      "student_status": true,
+      "university": "Politechnika Gdańska ul. Gabriela Narutowicza 11/12, 80-233 Gdańsk",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-05T08:12:19.589953+00:00",
+      "created_day": "2026-09-05",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "eeb4a56c-2413-4766-9cf5-33fd6da6e21d",
+      "full_name": "Konrad Kowalewski",
+      "email": "konradkowalewski570@gmail.com",
+      "phone": "781121665",
+      "dob": "2007-06-15",
+      "age": 19,
+      "student_status": true,
+      "university": "Politechnika Gdańska, Gabriela Narutowicza 11/12 80-222 Gdańsk",
+      "experience": true,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-06T19:47:25.710399+00:00",
+      "created_day": "2026-09-06",
+      "created_week": "2026-W36",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "455eb226-a075-4d44-bab6-0b81d88617c7",
+      "full_name": "Maria Bilicka",
+      "email": "maria.bilicka97@gmail.com",
+      "phone": "724 888 711",
+      "dob": "2007-02-01",
+      "age": 19,
+      "student_status": false,
+      "university": "Uniwersytet Szczeciński, aleja Papieża Jana Pawła II 22a, 70-453 Szczecin",
+      "experience": true,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-07T15:10:56.090096+00:00",
+      "created_day": "2026-09-07",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "d3461e3f-a679-4ded-8838-c8c615d486ff",
+      "full_name": "Hubert Gut",
+      "email": "guthubert6@gmail.com",
+      "phone": "661678146",
+      "dob": "2005-06-01",
+      "age": 21,
+      "student_status": true,
+      "university": "Gdański Uniwersytet Medyczny , Marii Skłodowskiej Curie 3a, 80-210 Gdańsk",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-08T11:59:36.298326+00:00",
+      "created_day": "2026-09-08",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "63b59336-7244-4275-bed3-b31dac548aa7",
+      "full_name": "Filip Formela",
+      "email": "filipformela22@gmail.com",
+      "phone": "+48 695345268",
+      "dob": "2005-08-15",
+      "age": 21,
+      "student_status": true,
+      "university": "Politechnika Gdańska, Gabriela Narutowicza 11/12, 80-222 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Polski: Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język polski"
+        }
+      ],
+      "subjects": [
+        "Język polski"
+      ],
+      "levels": [
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-08T16:22:13.058628+00:00",
+      "created_day": "2026-09-08",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "c7c2ccb0-a7b0-4d27-99e0-3aa3f7f10d2b",
+      "full_name": "Rita Palkij",
+      "email": "palkijrita@gmail.com",
+      "phone": "533319001",
+      "dob": "2005-03-15",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Papieski Jana Pawła II w Krakowie, ul. Bobrzyńskiego 10, 30-348 Kraków",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa): Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)"
+        },
+        {
+          "level": "Matura",
+          "subject": "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)"
+        }
+      ],
+      "subjects": [
+        "WOS, Edukacja Obywatelska, Filozofia (poziom zarówno podstawa jak i rozszerzenia, przygotowanie pod matury, 8 klasa)"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-08T22:47:25.424549+00:00",
+      "created_day": "2026-09-08",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "b1710fd4-9df3-4dee-978f-aecff533aa66",
+      "full_name": "Paweł Pecyna",
+      "email": "pppecyna@gmail.com",
+      "phone": "572652134",
+      "dob": "2005-05-22",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Ekonomiczny we Wrocławiu, ul. Komandorska 118/120, 53-345 Wrocław",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-10T19:59:03.603115+00:00",
+      "created_day": "2026-09-10",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "067d9592-6642-4fc8-8194-21faf4f5b3f7",
+      "full_name": "Michalina Danowska",
+      "email": "michalinadanowska1@gmail.com",
+      "phone": "576537240",
+      "dob": "2005-06-01",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Komisji Edukacji Narodowej w Krakowie  Podchorążych 2, 30-084 Kraków",
+      "experience": true,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Polski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura; Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura; Historia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język polski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Historia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Historia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Historia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Historia"
+        }
+      ],
+      "subjects": [
+        "Język polski",
+        "Matematyka",
+        "Historia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-11T10:41:41.528505+00:00",
+      "created_day": "2026-09-11",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "554c01c3-45d0-4b24-8a4c-890622af39c3",
+      "full_name": "Maja Grobelska",
+      "email": "majagrobelska@gmail.com",
+      "phone": "668184779",
+      "dob": "2005-07-20",
+      "age": 21,
+      "student_status": true,
+      "university": "Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu",
+      "experience": false,
+      "hours_per_week": "10 -15 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-11T12:41:35.787093+00:00",
+      "created_day": "2026-09-11",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "e1188d48-28bd-4323-926d-eb25bce2500d",
+      "full_name": "Katarzyna Gonera",
+      "email": "gonerakatarzyna8@gmail.com",
+      "phone": "798176968",
+      "dob": "2001-03-08",
+      "age": 25,
+      "student_status": true,
+      "university": "Uniwersytet Gdański",
+      "experience": true,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-12T09:01:13.604749+00:00",
+      "created_day": "2026-09-12",
+      "created_week": "2026-W37",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "bddf1d70-2e8f-45c0-8d01-0d6742e64d99",
+      "full_name": "Zuzanna Bieda",
+      "email": "zuziabieda13@gmail.com",
+      "phone": "602859432",
+      "dob": "2004-09-22",
+      "age": 22,
+      "student_status": true,
+      "university": "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie, al. Adama Mickiewicza 21, 31-120 Kraków",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Biologia: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Język angielski",
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-14T15:18:34.65748+00:00",
+      "created_day": "2026-09-14",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "0ed0a672-2a03-4878-9955-9a1ecbf53ca3",
+      "full_name": "Zuzanna Zielińska",
+      "email": "zuzanna.zielinska1708@gmail.com",
+      "phone": "537423348",
+      "dob": "2006-08-17",
+      "age": 20,
+      "student_status": true,
+      "university": "Uniwersytet Gdański, Wydział Biologii: Wita Stwosza 59, 80-314 Gdańsk",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-15T00:50:14.308735+00:00",
+      "created_day": "2026-09-15",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "3186c646-3d6c-4c15-900c-45c015da069e",
+      "full_name": "Dominika Wrycza",
+      "email": "dominikawrycza125@gmail.com",
+      "phone": "664467401",
+      "dob": "2006-09-10",
+      "age": 20,
+      "student_status": true,
+      "university": "Akademia Wychowania Fizycznego i Sportu im. Jędrzeja Śniadeckiego w Gdańsku, Kazimierza Górskiego 1",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-15T16:44:02.200534+00:00",
+      "created_day": "2026-09-15",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "98f33a57-f693-408b-85aa-49255846580d",
+      "full_name": "Bartłomiej Gutkowski",
+      "email": "bartekgutkowski28@gmail.com",
+      "phone": "577035201",
+      "dob": "2006-06-19",
+      "age": 20,
+      "student_status": true,
+      "university": "Politechnika Gdańska ul. Gabriela Narutowicza 11/12, 80-233 Gdańsk",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura"
+      ],
+      "tests_expected": 1,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-17T13:31:56.393787+00:00",
+      "created_day": "2026-09-17",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "b7a5409c-8e38-4a90-a4b5-15cc621fb2c1",
+      "full_name": "Krzysztof Kozłowski",
+      "email": "krzysztofkozlowski077@gmail.com",
+      "phone": "697471212",
+      "dob": "2007-11-22",
+      "age": 18,
+      "student_status": true,
+      "university": "Gdański Uniwersytet Medyczny ul Marii Skłodowskiej Curie 3a",
+      "experience": false,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Matura; Niemiecki: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Biologia: Szkoła podstawowa, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język niemiecki"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Biologia"
+        },
+        {
+          "level": "Matura",
+          "subject": "Biologia"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język niemiecki",
+        "Biologia"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Matura",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-19T12:58:19.202178+00:00",
+      "created_day": "2026-09-19",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "231c90fb-cca6-4a88-9bb5-0ac2fd5db63d",
+      "full_name": "Kacper Basta",
+      "email": "kacbas2649@gmail.com",
+      "phone": "531590527",
+      "dob": "2004-11-10",
+      "age": 22,
+      "student_status": true,
+      "university": "Uniwersytet Jagielloński, ul. Gołębia 24, 31-007 Kraków",
+      "experience": true,
+      "hours_per_week": "15 - 20 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony; Fizyka: Szkoła podstawowa, Szkoła średnia - poziom rozszerzony",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Fizyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Fizyka"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski",
+        "Fizyka"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony"
+      ],
+      "tests_expected": 3,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": false,
+      "test_sent_at": null,
+      "tests_reviewed_manually": false,
+      "status": "NEW",
+      "status_pl": "Nowy",
+      "created_at": "2026-09-19T21:31:48.702853+00:00",
+      "created_day": "2026-09-19",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": false,
+      "completed_all_tests": false
+    },
+    {
+      "id": "107db6df-5a2b-4107-84ac-12bc89f2bb1a",
+      "full_name": "Emilia Backhaus",
+      "email": "emiliabackhaus@gmail.com",
+      "phone": "730995447",
+      "dob": "2004-01-17",
+      "age": 22,
+      "student_status": true,
+      "university": "Politechnika Gdańska, ul. Gabriela Narutowicza 11/12, 80-233 Gdańsk",
+      "experience": true,
+      "hours_per_week": "3 - 10 godz./tyg",
+      "levels_raw": "Matematyka: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura; Angielski: Szkoła podstawowa, Szkoła średnia - poziom podstawowy, Szkoła średnia - poziom rozszerzony, Matura",
+      "cv_url": null,
+      "required_tests": [
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Matura",
+          "subject": "Matematyka"
+        },
+        {
+          "level": "Szkoła podstawowa",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom podstawowy",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Szkoła średnia - poziom rozszerzony",
+          "subject": "Język angielski"
+        },
+        {
+          "level": "Matura",
+          "subject": "Język angielski"
+        }
+      ],
+      "subjects": [
+        "Matematyka",
+        "Język angielski"
+      ],
+      "levels": [
+        "Szkoła podstawowa",
+        "Szkoła średnia - poziom podstawowy",
+        "Szkoła średnia - poziom rozszerzony",
+        "Matura"
+      ],
+      "tests_expected": 2,
+      "tests_completed": 0,
+      "test_results": [],
+      "test_sent_manually": true,
+      "test_sent_at": "2026-11-06",
+      "tests_reviewed_manually": false,
+      "status": "IN_PROGRESS",
+      "status_pl": "W toku",
+      "created_at": "2026-09-20T16:50:12.578241+00:00",
+      "created_day": "2026-09-20",
+      "created_week": "2026-W38",
+      "created_month": "2026-09",
+      "responded": true,
+      "completed_all_tests": false
+    }
+  ]
+}
