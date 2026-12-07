@@ -364,28 +364,76 @@ export async function updateTutorContactFields(
   revalidatePath("/admin/nauczyciele");
 }
 
+function priceAmount(value: number, field: string): number {
+  const amount = Number(value);
+  if (!Number.isFinite(amount) || amount < 0) {
+    throw new Error(`Nieprawidłowa stawka (${field}).`);
+  }
+  return Math.round(amount * 100) / 100;
+}
+
 export async function savePriceTiers(
   rows: Array<{ id?: string; label: string; client: number; worker: number; sortOrder: number }>,
 ) {
+  await requireAdminUserId();
   const supabase = createServiceClient();
 
-  const { data: existing } = await supabase.from("price_tiers").select("id");
-  if (existing?.length) {
-    await supabase.from("price_tiers").delete().in(
-      "id",
-      existing.map((e) => e.id),
-    );
+  const cleaned = rows
+    .map((row, index) => ({
+      id: row.id?.trim() || undefined,
+      label: row.label.trim(),
+      client: priceAmount(row.client, "klient"),
+      worker: priceAmount(row.worker, "pracownik"),
+      sortOrder: index,
+    }))
+    .filter((row) => row.label.length > 0);
+
+  if (cleaned.length === 0) {
+    throw new Error("Dodaj przynajmniej jedną pozycję cennika.");
   }
 
-  const insertRows = rows.map((r, i) => ({
-    label: r.label.trim(),
-    client_rate_pln: r.client,
-    worker_rate_pln: r.worker,
-    sort_order: r.sortOrder ?? i,
-  }));
+  const seen = new Set<string>();
+  for (const row of cleaned) {
+    const key = row.label.toLocaleLowerCase("pl");
+    if (seen.has(key)) {
+      throw new Error(`Poziom „${row.label}” jest wpisany dwa razy.`);
+    }
+    seen.add(key);
+  }
 
-  const { error } = await supabase.from("price_tiers").insert(insertRows);
-  if (error) throw error;
+  const { data: existing, error: readError } = await supabase.from("price_tiers").select("id");
+  if (readError) throw new Error(readError.message);
+
+  const existingIds = new Set((existing ?? []).map((row) => row.id as string));
+  const kept = new Set<string>();
+
+  for (const row of cleaned) {
+    const payload = {
+      label: row.label,
+      client_rate_pln: row.client,
+      worker_rate_pln: row.worker,
+      sort_order: row.sortOrder,
+    };
+
+    if (row.id && existingIds.has(row.id)) {
+      const { error } = await supabase.from("price_tiers").update(payload).eq("id", row.id);
+      if (error) throw new Error(error.message);
+      kept.add(row.id);
+      continue;
+    }
+
+    const { data, error } = await supabase.from("price_tiers").insert(payload).select("id").single();
+    if (error || !data?.id) {
+      throw new Error(error?.message ?? "Nie udało się dodać pozycji cennika.");
+    }
+    kept.add(data.id as string);
+  }
+
+  const removed = [...existingIds].filter((id) => !kept.has(id));
+  if (removed.length > 0) {
+    const { error } = await supabase.from("price_tiers").delete().in("id", removed);
+    if (error) throw new Error(error.message);
+  }
 
   bustTag(TAG.cennik);
   revalidatePath("/admin/cennik");

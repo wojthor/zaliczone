@@ -10,6 +10,25 @@ const PUBLIC_PATHS = [
   "/regulamin",
 ];
 
+function isServerAction(request: NextRequest) {
+  return request.headers.has("next-action");
+}
+
+/** Dokładnie `text/plain`, bez charset — inaczej klient akcji pokazuje ogólny błąd. */
+function actionFailure(message: string, status: number) {
+  return new NextResponse(message, {
+    status,
+    headers: { "content-type": "text/plain" },
+  });
+}
+
+function withSessionCookies(response: NextResponse, sessionResponse: NextResponse) {
+  for (const cookie of sessionResponse.cookies.getAll()) {
+    response.cookies.set(cookie);
+  }
+  return response;
+}
+
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
@@ -33,16 +52,22 @@ export async function middleware(request: NextRequest) {
   );
 
   if (!user && !isPublic) {
+    if (isServerAction(request)) {
+      return withSessionCookies(
+        actionFailure("Sesja wygasła. Odśwież stronę i zaloguj się ponownie.", 401),
+        supabaseResponse,
+      );
+    }
     const url = request.nextUrl.clone();
     url.pathname = "/login";
     url.searchParams.set("next", pathname);
-    return NextResponse.redirect(url);
+    return withSessionCookies(NextResponse.redirect(url), supabaseResponse);
   }
 
   if (user && pathname === "/login") {
     const url = request.nextUrl.clone();
     url.pathname = "/panel";
-    return NextResponse.redirect(url);
+    return withSessionCookies(NextResponse.redirect(url), supabaseResponse);
   }
 
   // Zalogowany ADMIN na /panel nie może wejść na panel korepetytora
@@ -57,7 +82,7 @@ export async function middleware(request: NextRequest) {
       if (profile?.role === "ADMIN" && pathname === "/panel") {
         const url = request.nextUrl.clone();
         url.pathname = "/admin";
-        return NextResponse.redirect(url);
+        return withSessionCookies(NextResponse.redirect(url), supabaseResponse);
       }
     } catch {
       // ignore
@@ -73,9 +98,15 @@ export async function middleware(request: NextRequest) {
         .maybeSingle();
 
       if (profile?.role !== "ADMIN") {
+        if (isServerAction(request)) {
+          return withSessionCookies(
+            actionFailure("Brak uprawnień koordynatora.", 403),
+            supabaseResponse,
+          );
+        }
         const url = request.nextUrl.clone();
         url.pathname = "/panel";
-        return NextResponse.redirect(url);
+        return withSessionCookies(NextResponse.redirect(url), supabaseResponse);
       }
     } catch {
       // Supabase unreachable - allow request through; page may show its own error.
